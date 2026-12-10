@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · The Penny Effect</title>
+<meta name="description" content="Privacy Policy for The Penny Effect and its internal publishing tool, FinanceStudio, which uses YouTube API Services.">
+<link rel="canonical" href="https://jhonjhon96.github.io/thepennyeffect/privacy.html">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header><a href="./"><img src="assets/logo.png" alt="The Penny Effect logo"></a><div><div class="brand">The Penny <b>Effect</b></div><div class="tag">Small Moves. Big Impact.</div></div></header>
+<main>
+<h1>Privacy Policy</h1>
+<p class="muted">Effective date: December 9, 2026 · Last updated: December 9, 2026</p>
+
+<p>This Privacy Policy explains how <strong>The Penny Effect</strong> ("we", "us", "our") accesses, uses, stores, shares, protects and deletes information when it uses <strong>FinanceStudio</strong>, our internal publishing application, and when you visit this website. It also explains how to revoke access and how to contact us.</p>
+
+<h2>1. Who we are and who uses FinanceStudio</h2>
+<p>The Penny Effect is an independent publisher of educational videos about personal finance, available on YouTube at <a href="https://www.youtube.com/@ThePennyEffectTV">@ThePennyEffectTV</a>. FinanceStudio is a desktop application that runs on the channel owner's own computer. It is <strong>not offered to the public</strong>: its only user is the owner of The Penny Effect, who signs in with the Google account that manages The Penny Effect YouTube channel. By authorizing FinanceStudio, that user agrees to this Privacy Policy.</p>
+
+<h2>2. FinanceStudio uses YouTube API Services</h2>
+<p>FinanceStudio uses <strong>YouTube API Services</strong> (the YouTube Data API) to upload The Penny Effect's own videos to The Penny Effect's own YouTube channel and to check that each upload was processed and has the intended visibility. Use of YouTube through FinanceStudio is subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of data is described in the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>.</p>
+
+<h2>3. Google user data we access</h2>
+<p>When the owner signs in with Google and grants permission, FinanceStudio requests only these two permissions (OAuth scopes):</p>
+<ul>
+  <li><strong>Manage your YouTube videos</strong> (<code>https://www.googleapis.com/auth/youtube.upload</code>): used only to upload a video file together with the title, description, tags, category, language, visibility setting and audience/disclosure settings that we prepared for that video.</li>
+  <li><strong>View your YouTube account</strong> (<code>https://www.googleapis.com/auth/youtube.readonly</code>): used only to read
+    <ul>
+      <li>the authorized channel's ID, title and handle, to confirm that the account is The Penny Effect channel (if it is not, access is revoked and deleted immediately);</li>
+      <li>the list of videos in the channel's uploads, with their tags, to detect whether a video was already uploaded and avoid duplicates;</li>
+      <li>the upload, processing and privacy status, publish time, duration, resolution and file size of videos that FinanceStudio uploaded, to verify each upload.</li>
+    </ul>
+  </li>
+</ul>
+<p>FinanceStudio does <strong>not</strong> access, collect or store information about viewers, subscribers, commenters or any other person; it does not read comments, messages, analytics, subscriptions, playlists of other users, payment information or contacts. It cannot delete videos and does not change any video other than the ones it uploads.</p>
+
+<h2>4. How we use the data</h2>
+<p>Data obtained through YouTube API Services is used only to provide FinanceStudio's publishing features to its owner: uploading our videos, preventing duplicate uploads, verifying processing and visibility, showing that status in FinanceStudio's local dashboard, and freeing up local disk space after a video is confirmed as published. We do not use this data for advertising, profiling, credit or lending decisions, or to train artificial intelligence or machine-learning models, and we do not sell it.</p>
+
+<h2>5. How we share the data</h2>
+<p>We do not share, sell, rent or transfer Google user data to anyone. The only transmission is the one needed to provide the feature: FinanceStudio sends our videos and their metadata to YouTube (Google) over encrypted HTTPS connections. No other person reads the data; the owner sees it only in FinanceStudio on their own computer.</p>
+
+<h2>6. How and where the data is stored</h2>
+<p>All data is stored <strong>only on the owner's own computer</strong> (an Apple Mac). FinanceStudio stores information on that device as follows:</p>
+<ul>
+  <li><strong>Authorization credentials</strong> (the OAuth client credentials and the refresh token) are stored only in the macOS Keychain. Short-lived access tokens are kept only in memory and expire within about one hour. Credentials are never written to ordinary files, logs or source code, and are never sent anywhere except to Google's authorization servers.</li>
+  <li><strong>Account record</strong>: the channel ID, title, handle and uploads-list ID, the granted permissions and the authorization dates, in a local file, to confirm the connected channel.</li>
+  <li><strong>Publishing records</strong>: for each of our own videos, the YouTube video ID, the scheduled time, our own metadata and the latest status read from YouTube, in a local database, to avoid duplicate uploads and to verify publication.</li>
+  <li><strong>Verification reports</strong>: after a test or publication, a local report records what we sent, the video ID, timings and whether each check passed. Values read from YouTube in these reports are subject to the same 30-day rule below.</li>
+</ul>
+
+<h2>7. Retention and deletion</h2>
+<ul>
+  <li>Status information read from YouTube is <strong>refreshed or deleted within 30 days</strong>. When FinanceStudio runs, it deletes any such information that has not been refreshed in the last 30 days.</li>
+  <li>The YouTube video IDs of the videos that FinanceStudio uploaded are kept as part of the publishing record while that video is managed by FinanceStudio, because they prevent the same video from being uploaded twice.</li>
+  <li>If the owner disconnects YouTube from FinanceStudio, the application revokes the token with Google immediately and deletes the stored authorization credentials, the account record and the stored YouTube status information.</li>
+  <li>If access is revoked from the Google security settings page instead, FinanceStudio detects it the next time it contacts YouTube, stops all YouTube activity, and at that point deletes the stored refresh token, the account record and the stored YouTube status information. While automatic publishing is active, FinanceStudio contacts YouTube several times a day.</li>
+  <li>Removing FinanceStudio's data from the owner's computer deletes all of the above.</li>
+</ul>
+
+<h2>8. How to revoke access</h2>
+<p>You can revoke FinanceStudio's access to your Google account at any time from the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a> (Third-party apps &amp; services). The owner can also disconnect from inside FinanceStudio, which revokes the token with Google and deletes the stored data as described above.</p>
+
+<h2>9. Security</h2>
+<p>Credentials are kept in the macOS Keychain. All communication with Google uses HTTPS and is restricted to Google's official API hosts. FinanceStudio does not follow redirects when credentials are attached, and removes token-like values from any error message or log.</p>
+
+<h2>10. This website</h2>
+<p>This website is a static site hosted by GitHub Pages. Our pages set no cookies, store nothing on your device and include no analytics, advertising or tracking scripts, and no third-party content is served on them. As the hosting provider, GitHub may collect technical information such as IP addresses for security and operations, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
+
+<h2>11. Our videos</h2>
+<p>Our videos are for general education only and are not financial advice. Narration is AI-generated (text-to-speech) and visuals are computer animation. Penny is a cartoon mascot, not a financial advisor. When you watch our videos on YouTube, YouTube's own terms and Google's privacy policy apply to that viewing; we do not receive personal information about individual viewers through FinanceStudio.</p>
+
+<h2>12. Children</h2>
+<p>FinanceStudio is used only by its adult owner. Our content is made for adults and is not directed to children under 13.</p>
+
+<h2>13. Changes to this policy</h2>
+<p>We will post any change on this page with a new "Last updated" date. If a change affects how Google user data is used, we will update it before the change takes effect.</p>
+
+<h2>14. Contact</h2>
+<p>For questions or complaints about privacy, or to ask about the data described here, contact The Penny Effect at <a href="mailto:paulface26@gmail.com">paulface26@gmail.com</a>.</p>
+</main>
+<footer><a href="./">Home</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></footer>
+</body>
+</html>
